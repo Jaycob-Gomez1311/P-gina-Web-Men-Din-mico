@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Menú Dinámico Multinivel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Menú Dinámico</h1>
+
+<nav id="menu"></nav>
+
+<h2>Agregar / Editar opción</h2>
+<form id="formMenu">
+  <input type="hidden" id="editId">
+
+  <input type="text" id="nombre" placeholder="Nombre" required>
+  <input type="text" id="enlace" placeholder="Enlace (#algo o https://)" required>
+
+  <select id="parent">
+    <option value="">Menú principal</option>
+  </select>
+
+  <button type="submit">Guardar</button>
+  <button onclick="resetMenu()">Restaurar menú de fábrica</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
